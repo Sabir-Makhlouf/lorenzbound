@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "lorenzbound: Exact Monotonic Lower Bounds on the Electronic Lorenz Number"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+keywords:
+  - Wiedemann-Franz law
+  - Lorenz number
+  - thermoelectric transport
+  - Boltzmann transport
+  - density functional theory
+  - BoltzTraP
+abstract: >-
+  A Python library and reproducible verification suite for universal,
+  parameter-free lower bounds on the electronic Lorenz number in linear
+  elastic transport across monotonic band structures and bipolar gapped
+  semiconductors.
+authors:
+  - family-names: "<YOUR-FAMILY-NAME>"
+    given-names: "<YOUR-GIVEN-NAME>"
+repository-code: "https://github.com/<your-username>/lorenzbound"
